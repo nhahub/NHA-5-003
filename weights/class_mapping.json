@@ -1,0 +1,802 @@
+[
+  {
+    "class_id": 0,
+    "gloss": "book",
+    "train_count": 5,
+    "val_count": 1,
+    "test_count": 0,
+    "total_usable": 6
+  },
+  {
+    "class_id": 1,
+    "gloss": "drink",
+    "train_count": 11,
+    "val_count": 3,
+    "test_count": 1,
+    "total_usable": 15
+  },
+  {
+    "class_id": 2,
+    "gloss": "computer",
+    "train_count": 10,
+    "val_count": 3,
+    "test_count": 1,
+    "total_usable": 14
+  },
+  {
+    "class_id": 3,
+    "gloss": "before",
+    "train_count": 12,
+    "val_count": 1,
+    "test_count": 3,
+    "total_usable": 16
+  },
+  {
+    "class_id": 4,
+    "gloss": "chair",
+    "train_count": 5,
+    "val_count": 2,
+    "test_count": 0,
+    "total_usable": 7
+  },
+  {
+    "class_id": 5,
+    "gloss": "go",
+    "train_count": 11,
+    "val_count": 3,
+    "test_count": 1,
+    "total_usable": 15
+  },
+  {
+    "class_id": 6,
+    "gloss": "clothes",
+    "train_count": 4,
+    "val_count": 0,
+    "test_count": 1,
+    "total_usable": 5
+  },
+  {
+    "class_id": 7,
+    "gloss": "who",
+    "train_count": 10,
+    "val_count": 3,
+    "test_count": 1,
+    "total_usable": 14
+  },
+  {
+    "class_id": 8,
+    "gloss": "candy",
+    "train_count": 8,
+    "val_count": 2,
+    "test_count": 3,
+    "total_usable": 13
+  },
+  {
+    "class_id": 9,
+    "gloss": "cousin",
+    "train_count": 9,
+    "val_count": 3,
+    "test_count": 2,
+    "total_usable": 14
+  },
+  {
+    "class_id": 10,
+    "gloss": "deaf",
+    "train_count": 7,
+    "val_count": 2,
+    "test_count": 2,
+    "total_usable": 11
+  },
+  {
+    "class_id": 11,
+    "gloss": "fine",
+    "train_count": 6,
+    "val_count": 2,
+    "test_count": 1,
+    "total_usable": 9
+  },
+  {
+    "class_id": 12,
+    "gloss": "help",
+    "train_count": 10,
+    "val_count": 2,
+    "test_count": 2,
+    "total_usable": 14
+  },
+  {
+    "class_id": 13,
+    "gloss": "no",
+    "train_count": 8,
+    "val_count": 2,
+    "test_count": 1,
+    "total_usable": 11
+  },
+  {
+    "class_id": 14,
+    "gloss": "thin",
+    "train_count": 11,
+    "val_count": 3,
+    "test_count": 2,
+    "total_usable": 16
+  },
+  {
+    "class_id": 15,
+    "gloss": "walk",
+    "train_count": 9,
+    "val_count": 1,
+    "test_count": 1,
+    "total_usable": 11
+  },
+  {
+    "class_id": 16,
+    "gloss": "year",
+    "train_count": 7,
+    "val_count": 1,
+    "test_count": 2,
+    "total_usable": 10
+  },
+  {
+    "class_id": 17,
+    "gloss": "yes",
+    "train_count": 9,
+    "val_count": 2,
+    "test_count": 1,
+    "total_usable": 12
+  },
+  {
+    "class_id": 18,
+    "gloss": "all",
+    "train_count": 7,
+    "val_count": 0,
+    "test_count": 1,
+    "total_usable": 8
+  },
+  {
+    "class_id": 19,
+    "gloss": "black",
+    "train_count": 8,
+    "val_count": 2,
+    "test_count": 0,
+    "total_usable": 10
+  },
+  {
+    "class_id": 20,
+    "gloss": "cool",
+    "train_count": 11,
+    "val_count": 3,
+    "test_count": 2,
+    "total_usable": 16
+  },
+  {
+    "class_id": 21,
+    "gloss": "finish",
+    "train_count": 6,
+    "val_count": 2,
+    "test_count": 1,
+    "total_usable": 9
+  },
+  {
+    "class_id": 22,
+    "gloss": "hot",
+    "train_count": 8,
+    "val_count": 2,
+    "test_count": 0,
+    "total_usable": 10
+  },
+  {
+    "class_id": 23,
+    "gloss": "like",
+    "train_count": 6,
+    "val_count": 2,
+    "test_count": 2,
+    "total_usable": 10
+  },
+  {
+    "class_id": 24,
+    "gloss": "many",
+    "train_count": 9,
+    "val_count": 1,
+    "test_count": 0,
+    "total_usable": 10
+  },
+  {
+    "class_id": 25,
+    "gloss": "mother",
+    "train_count": 10,
+    "val_count": 1,
+    "test_count": 0,
+    "total_usable": 11
+  },
+  {
+    "class_id": 26,
+    "gloss": "now",
+    "train_count": 5,
+    "val_count": 3,
+    "test_count": 1,
+    "total_usable": 9
+  },
+  {
+    "class_id": 27,
+    "gloss": "orange",
+    "train_count": 8,
+    "val_count": 2,
+    "test_count": 0,
+    "total_usable": 10
+  },
+  {
+    "class_id": 28,
+    "gloss": "table",
+    "train_count": 5,
+    "val_count": 0,
+    "test_count": 0,
+    "total_usable": 5
+  },
+  {
+    "class_id": 29,
+    "gloss": "thanksgiving",
+    "train_count": 9,
+    "val_count": 3,
+    "test_count": 1,
+    "total_usable": 13
+  },
+  {
+    "class_id": 30,
+    "gloss": "what",
+    "train_count": 6,
+    "val_count": 3,
+    "test_count": 3,
+    "total_usable": 12
+  },
+  {
+    "class_id": 31,
+    "gloss": "woman",
+    "train_count": 9,
+    "val_count": 1,
+    "test_count": 1,
+    "total_usable": 11
+  },
+  {
+    "class_id": 32,
+    "gloss": "bed",
+    "train_count": 12,
+    "val_count": 1,
+    "test_count": 0,
+    "total_usable": 13
+  },
+  {
+    "class_id": 33,
+    "gloss": "blue",
+    "train_count": 6,
+    "val_count": 1,
+    "test_count": 1,
+    "total_usable": 8
+  },
+  {
+    "class_id": 34,
+    "gloss": "bowling",
+    "train_count": 10,
+    "val_count": 2,
+    "test_count": 1,
+    "total_usable": 13
+  },
+  {
+    "class_id": 35,
+    "gloss": "can",
+    "train_count": 7,
+    "val_count": 1,
+    "test_count": 1,
+    "total_usable": 9
+  },
+  {
+    "class_id": 36,
+    "gloss": "dog",
+    "train_count": 8,
+    "val_count": 1,
+    "test_count": 2,
+    "total_usable": 11
+  },
+  {
+    "class_id": 37,
+    "gloss": "family",
+    "train_count": 10,
+    "val_count": 1,
+    "test_count": 0,
+    "total_usable": 11
+  },
+  {
+    "class_id": 38,
+    "gloss": "fish",
+    "train_count": 7,
+    "val_count": 2,
+    "test_count": 1,
+    "total_usable": 10
+  },
+  {
+    "class_id": 39,
+    "gloss": "graduate",
+    "train_count": 8,
+    "val_count": 2,
+    "test_count": 0,
+    "total_usable": 10
+  },
+  {
+    "class_id": 40,
+    "gloss": "hat",
+    "train_count": 8,
+    "val_count": 1,
+    "test_count": 0,
+    "total_usable": 9
+  },
+  {
+    "class_id": 41,
+    "gloss": "hearing",
+    "train_count": 7,
+    "val_count": 0,
+    "test_count": 1,
+    "total_usable": 8
+  },
+  {
+    "class_id": 42,
+    "gloss": "kiss",
+    "train_count": 6,
+    "val_count": 1,
+    "test_count": 2,
+    "total_usable": 9
+  },
+  {
+    "class_id": 43,
+    "gloss": "language",
+    "train_count": 6,
+    "val_count": 2,
+    "test_count": 2,
+    "total_usable": 10
+  },
+  {
+    "class_id": 44,
+    "gloss": "later",
+    "train_count": 8,
+    "val_count": 4,
+    "test_count": 0,
+    "total_usable": 12
+  },
+  {
+    "class_id": 45,
+    "gloss": "man",
+    "train_count": 10,
+    "val_count": 2,
+    "test_count": 0,
+    "total_usable": 12
+  },
+  {
+    "class_id": 46,
+    "gloss": "shirt",
+    "train_count": 8,
+    "val_count": 2,
+    "test_count": 2,
+    "total_usable": 12
+  },
+  {
+    "class_id": 47,
+    "gloss": "study",
+    "train_count": 9,
+    "val_count": 0,
+    "test_count": 1,
+    "total_usable": 10
+  },
+  {
+    "class_id": 48,
+    "gloss": "tall",
+    "train_count": 10,
+    "val_count": 2,
+    "test_count": 1,
+    "total_usable": 13
+  },
+  {
+    "class_id": 49,
+    "gloss": "white",
+    "train_count": 8,
+    "val_count": 1,
+    "test_count": 1,
+    "total_usable": 10
+  },
+  {
+    "class_id": 50,
+    "gloss": "wrong",
+    "train_count": 7,
+    "val_count": 0,
+    "test_count": 1,
+    "total_usable": 8
+  },
+  {
+    "class_id": 51,
+    "gloss": "accident",
+    "train_count": 9,
+    "val_count": 2,
+    "test_count": 2,
+    "total_usable": 13
+  },
+  {
+    "class_id": 52,
+    "gloss": "apple",
+    "train_count": 8,
+    "val_count": 3,
+    "test_count": 0,
+    "total_usable": 11
+  },
+  {
+    "class_id": 53,
+    "gloss": "bird",
+    "train_count": 7,
+    "val_count": 2,
+    "test_count": 1,
+    "total_usable": 10
+  },
+  {
+    "class_id": 54,
+    "gloss": "change",
+    "train_count": 9,
+    "val_count": 2,
+    "test_count": 1,
+    "total_usable": 12
+  },
+  {
+    "class_id": 55,
+    "gloss": "color",
+    "train_count": 6,
+    "val_count": 1,
+    "test_count": 1,
+    "total_usable": 8
+  },
+  {
+    "class_id": 56,
+    "gloss": "corn",
+    "train_count": 10,
+    "val_count": 0,
+    "test_count": 2,
+    "total_usable": 12
+  },
+  {
+    "class_id": 57,
+    "gloss": "cow",
+    "train_count": 5,
+    "val_count": 3,
+    "test_count": 1,
+    "total_usable": 9
+  },
+  {
+    "class_id": 58,
+    "gloss": "dance",
+    "train_count": 7,
+    "val_count": 0,
+    "test_count": 0,
+    "total_usable": 7
+  },
+  {
+    "class_id": 59,
+    "gloss": "dark",
+    "train_count": 9,
+    "val_count": 1,
+    "test_count": 2,
+    "total_usable": 12
+  },
+  {
+    "class_id": 60,
+    "gloss": "doctor",
+    "train_count": 8,
+    "val_count": 1,
+    "test_count": 1,
+    "total_usable": 10
+  },
+  {
+    "class_id": 61,
+    "gloss": "eat",
+    "train_count": 5,
+    "val_count": 2,
+    "test_count": 0,
+    "total_usable": 7
+  },
+  {
+    "class_id": 62,
+    "gloss": "enjoy",
+    "train_count": 7,
+    "val_count": 1,
+    "test_count": 0,
+    "total_usable": 8
+  },
+  {
+    "class_id": 63,
+    "gloss": "forget",
+    "train_count": 5,
+    "val_count": 0,
+    "test_count": 2,
+    "total_usable": 7
+  },
+  {
+    "class_id": 64,
+    "gloss": "give",
+    "train_count": 6,
+    "val_count": 2,
+    "test_count": 2,
+    "total_usable": 10
+  },
+  {
+    "class_id": 65,
+    "gloss": "last",
+    "train_count": 8,
+    "val_count": 2,
+    "test_count": 2,
+    "total_usable": 12
+  },
+  {
+    "class_id": 66,
+    "gloss": "meet",
+    "train_count": 7,
+    "val_count": 1,
+    "test_count": 1,
+    "total_usable": 9
+  },
+  {
+    "class_id": 67,
+    "gloss": "pink",
+    "train_count": 8,
+    "val_count": 1,
+    "test_count": 0,
+    "total_usable": 9
+  },
+  {
+    "class_id": 68,
+    "gloss": "pizza",
+    "train_count": 8,
+    "val_count": 2,
+    "test_count": 2,
+    "total_usable": 12
+  },
+  {
+    "class_id": 69,
+    "gloss": "play",
+    "train_count": 8,
+    "val_count": 1,
+    "test_count": 2,
+    "total_usable": 11
+  },
+  {
+    "class_id": 70,
+    "gloss": "school",
+    "train_count": 7,
+    "val_count": 2,
+    "test_count": 0,
+    "total_usable": 9
+  },
+  {
+    "class_id": 71,
+    "gloss": "secretary",
+    "train_count": 8,
+    "val_count": 1,
+    "test_count": 1,
+    "total_usable": 10
+  },
+  {
+    "class_id": 72,
+    "gloss": "short",
+    "train_count": 9,
+    "val_count": 3,
+    "test_count": 1,
+    "total_usable": 13
+  },
+  {
+    "class_id": 73,
+    "gloss": "time",
+    "train_count": 5,
+    "val_count": 2,
+    "test_count": 1,
+    "total_usable": 8
+  },
+  {
+    "class_id": 74,
+    "gloss": "want",
+    "train_count": 6,
+    "val_count": 2,
+    "test_count": 1,
+    "total_usable": 9
+  },
+  {
+    "class_id": 75,
+    "gloss": "work",
+    "train_count": 7,
+    "val_count": 2,
+    "test_count": 1,
+    "total_usable": 10
+  },
+  {
+    "class_id": 76,
+    "gloss": "africa",
+    "train_count": 6,
+    "val_count": 2,
+    "test_count": 1,
+    "total_usable": 9
+  },
+  {
+    "class_id": 77,
+    "gloss": "basketball",
+    "train_count": 9,
+    "val_count": 2,
+    "test_count": 1,
+    "total_usable": 12
+  },
+  {
+    "class_id": 78,
+    "gloss": "birthday",
+    "train_count": 5,
+    "val_count": 0,
+    "test_count": 1,
+    "total_usable": 6
+  },
+  {
+    "class_id": 79,
+    "gloss": "brown",
+    "train_count": 6,
+    "val_count": 1,
+    "test_count": 1,
+    "total_usable": 8
+  },
+  {
+    "class_id": 80,
+    "gloss": "but",
+    "train_count": 4,
+    "val_count": 1,
+    "test_count": 2,
+    "total_usable": 7
+  },
+  {
+    "class_id": 81,
+    "gloss": "cheat",
+    "train_count": 6,
+    "val_count": 3,
+    "test_count": 1,
+    "total_usable": 10
+  },
+  {
+    "class_id": 82,
+    "gloss": "city",
+    "train_count": 6,
+    "val_count": 2,
+    "test_count": 1,
+    "total_usable": 9
+  },
+  {
+    "class_id": 83,
+    "gloss": "cook",
+    "train_count": 7,
+    "val_count": 1,
+    "test_count": 0,
+    "total_usable": 8
+  },
+  {
+    "class_id": 84,
+    "gloss": "decide",
+    "train_count": 7,
+    "val_count": 2,
+    "test_count": 0,
+    "total_usable": 9
+  },
+  {
+    "class_id": 85,
+    "gloss": "full",
+    "train_count": 6,
+    "val_count": 3,
+    "test_count": 1,
+    "total_usable": 10
+  },
+  {
+    "class_id": 86,
+    "gloss": "how",
+    "train_count": 6,
+    "val_count": 1,
+    "test_count": 2,
+    "total_usable": 9
+  },
+  {
+    "class_id": 87,
+    "gloss": "jacket",
+    "train_count": 5,
+    "val_count": 2,
+    "test_count": 0,
+    "total_usable": 7
+  },
+  {
+    "class_id": 88,
+    "gloss": "letter",
+    "train_count": 9,
+    "val_count": 1,
+    "test_count": 1,
+    "total_usable": 11
+  },
+  {
+    "class_id": 89,
+    "gloss": "medicine",
+    "train_count": 7,
+    "val_count": 0,
+    "test_count": 1,
+    "total_usable": 8
+  },
+  {
+    "class_id": 90,
+    "gloss": "need",
+    "train_count": 5,
+    "val_count": 1,
+    "test_count": 0,
+    "total_usable": 6
+  },
+  {
+    "class_id": 91,
+    "gloss": "paint",
+    "train_count": 5,
+    "val_count": 2,
+    "test_count": 0,
+    "total_usable": 7
+  },
+  {
+    "class_id": 92,
+    "gloss": "paper",
+    "train_count": 7,
+    "val_count": 1,
+    "test_count": 0,
+    "total_usable": 8
+  },
+  {
+    "class_id": 93,
+    "gloss": "pull",
+    "train_count": 6,
+    "val_count": 2,
+    "test_count": 1,
+    "total_usable": 9
+  },
+  {
+    "class_id": 94,
+    "gloss": "purple",
+    "train_count": 5,
+    "val_count": 2,
+    "test_count": 1,
+    "total_usable": 8
+  },
+  {
+    "class_id": 95,
+    "gloss": "right",
+    "train_count": 5,
+    "val_count": 2,
+    "test_count": 2,
+    "total_usable": 9
+  },
+  {
+    "class_id": 96,
+    "gloss": "same",
+    "train_count": 6,
+    "val_count": 2,
+    "test_count": 1,
+    "total_usable": 9
+  },
+  {
+    "class_id": 97,
+    "gloss": "son",
+    "train_count": 8,
+    "val_count": 2,
+    "test_count": 0,
+    "total_usable": 10
+  },
+  {
+    "class_id": 98,
+    "gloss": "tell",
+    "train_count": 7,
+    "val_count": 2,
+    "test_count": 1,
+    "total_usable": 10
+  },
+  {
+    "class_id": 99,
+    "gloss": "thursday",
+    "train_count": 9,
+    "val_count": 2,
+    "test_count": 0,
+    "total_usable": 11
+  }
+]

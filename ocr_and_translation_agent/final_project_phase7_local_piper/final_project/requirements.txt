@@ -1,0 +1,29 @@
+# --- OCR / vision ---
+paddlepaddle
+paddleocr
+opencv-python
+numpy
+scikit-learn==1.9.1   # MUST match the saved classifier (docs/CLASSIFIER.md)
+joblib
+# --- LLM / translation / speech ---
+groq
+piper-tts>=1.2,<2          # local offline Arabic/English TTS
+python-dotenv
+# --- Speech-to-text (Whisper via CTranslate2). Needs Python wheels for ctranslate2/av/onnxruntime: if install fails on
+# --- a very new Python, use 3.11/3.12. GPU use additionally needs the CUDA 12 runtime libraries (README: GPU notes).
+faster-whisper
+# --- Workflow orchestration (REQUIRED: app/graph builds the Master Orchestrator with it) ---
+# Unpinned on purpose: app/graph/builder.py only uses the core StateGraph API. The real-LangGraph test suite
+# (tests.test_graph_workflows.RealLangGraphWorkflowTests) has NOT been run yet; once it passes on your machine,
+# pin the version you verified: python -m scripts.verify_real_env --pin-langgraph   (or: pip show langgraph).
+langgraph
+# --- API server ---
+fastapi
+uvicorn
+python-multipart      # REQUIRED by FastAPI to parse the multipart upload of POST /api/v1/process/image
+pydantic>=2           # API request/response schemas (app/api/schemas.py) and the legacy router
+# --- Testing (optional) ---
+pytest                # tests are plain unittest; pytest can run them too
+httpx                 # needed only by fastapi.testclient (enables the real HTTP / OpenAPI tests)
+# FFmpeg is NOT a Python package: see README.md ("Optional: FFmpeg")
+# paddlepaddle / paddleocr / opencv versions are intentionally unpinned until `pip freeze` from your working machine is provided.

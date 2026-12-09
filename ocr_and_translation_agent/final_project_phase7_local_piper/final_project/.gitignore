@@ -1,0 +1,17 @@
+# secrets
+.env
+# runtime data
+storage/
+crops/
+ocr_results.json
+final_text.txt
+final_text_report.json
+# python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# Downloaded local Piper voice models (large binary assets)
+models/tts/*.onnx
+models/tts/*.onnx.json

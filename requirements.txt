@@ -1,0 +1,79 @@
+# ==============================================================================
+# SignBridge — Python Package Requirements
+# ==============================================================================
+# Tested with Python 3.10–3.12 on Windows 10/11 and Linux (Ubuntu 22.04 / WSL2).
+#
+# NOTE ON PYTORCH & CUDA:
+# If you have an NVIDIA GPU, install the CUDA-enabled PyTorch build FIRST before
+# running `pip install -r requirements.txt`:
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu124
+#
+# If running on CPU only, standard PyTorch from PyPI can be installed:
+#   pip install torch torchvision
+# ==============================================================================
+
+# --- Numerical & Core Runtime ---
+# NOTE: numpy>=2.0 is required by mediapipe 0.10.x; scipy>=1.15.0 matches numpy 2.x.
+numpy>=2.0.0
+scipy>=1.15.0
+pandas>=2.0.0,<2.3.0
+tqdm>=4.65.0
+
+# --- Computer Vision & Visual Preprocessing ---
+# Pin OpenCV to 4.x (<5.0.0) so cv2.HOGDescriptor remains available for OCR script
+# classification alongside MediaPipe and YOLOv8.
+mediapipe>=0.10.9,<0.10.15
+ultralytics>=8.0.0,<8.5.0
+opencv-python>=4.10.0,<5.0.0
+opencv-contrib-python>=4.10.0,<5.0.0
+Pillow>=10.0.0
+decord>=0.6.0
+
+# --- SHuBERT Motion Encoder & Model Dependencies ---
+fairseq>=0.12.2
+omegaconf>=2.3.0
+hydra-core>=1.3.0
+
+# --- Jupyter Notebook & Interactive Live-Preview UI ---
+ipywidgets>=8.0.0,<9.0.0
+IPython>=8.12.0
+notebook>=7.0.0
+jupyterlab>=4.0.0
+
+# ==============================================================================
+# SignBridge Unified App — Agents & Integration Layer
+# ==============================================================================
+
+# --- Gradio Frontend ---
+gradio>=4.0.0
+
+# --- Preprocessing, Context & Translation Agents (LangGraph + Groq LLM) ---
+langgraph>=1.0.0
+groq>=0.9.0
+
+# --- Translation Agent: Local Offline Piper TTS + FFmpeg + gTTS fallback ---
+piper-tts>=1.2,<2
+imageio-ffmpeg>=0.5.0
+gTTS>=2.3.0
+
+# --- Speech-to-Text (Whisper via CTranslate2) ---
+faster-whisper>=1.1.0
+
+# --- FastAPI Server (Phase 7 standalone / legacy endpoints) ---
+fastapi>=0.100.0
+uvicorn>=0.22.0
+python-multipart>=0.0.9
+pydantic>=2.0.0
+
+# --- Environment configuration ---
+python-dotenv>=1.0.0
+
+# --- OCR Classifier & Optional PaddleOCR Engine ---
+# scikit-learn==1.9.1 is required to match models/script_classifier.joblib.
+# PaddleOCR is optional (install only if using image OCR):
+#   pip install paddlepaddle
+#   pip install paddleocr
+# paddlepaddle
+# paddleocr
+scikit-learn==1.9.1
+joblib>=1.3.0
